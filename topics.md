@@ -1495,6 +1495,8 @@
 
 ## others 
 
+- [jasonpersinger/ghoulbox-fm1-dungeon-synth](https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth) - GHOULBOX: dungeon synth firmware for the M-VAVE FM-1 (a fork of Felucca): cathedral reverb, tape, hurdy-gurdy engine, 59 curated sounds, old-RPG screen
+- [hugelton/Felucca](https://github.com/hugelton/Felucca) - Custom firmware for M-VAVE FM-1
 - [un33k/python-slugify](https://github.com/un33k/python-slugify) - Returns unicode slugs
 - [Sensirion/sht43-demoboard-ble-firmware](https://github.com/Sensirion/sht43-demoboard-ble-firmware) - Github repository for SHT43 DemoBoard BLE firmware
 - [easyw/kicadStepUpMod](https://github.com/easyw/kicadStepUpMod) - kicadStepUp: ECAD to MCAD FreeCAD WorkBench
@@ -1662,7 +1664,7 @@
 - [prospector-dev/prospector](https://github.com/prospector-dev/prospector) - Inspects Python source files and provides information about type and location of classes, methods etc
 - [shamansir/noodle](https://github.com/shamansir/noodle) - Visual programming UI and framework driven by pure functional language and data streams
 - [jsingh811/pyAudioProcessing](https://github.com/jsingh811/pyAudioProcessing) - Audio feature extraction and classification
-- [django-commons/django-taggit](https://github.com/django-commons/django-taggit) - Simple tagging for django
+- [django-commons/django-taggit](https://github.com/django-commons/django-taggit) - Simple tagging for Django
 - [tamberg/fhnw-idb](https://github.com/tamberg/fhnw-idb) - FHNW Competence IoT Data Collection (idb)
 - [m-yuhas/musical_hash](https://github.com/m-yuhas/musical_hash) - Like random art, but with sound
 - [previouslyanywhere/ads](https://github.com/previouslyanywhere/ads) - store data in soundwaves
@@ -2001,7 +2003,9 @@
 - [reprappro/melzi](https://github.com/reprappro/melzi) - Melzi Ardentissimo
 - [aterrien/jQuery-Kontrol](https://github.com/aterrien/jQuery-Kontrol) - Experimental JavaScript jQuery library of UI controls ; dial (was jQuery Knob), XY pad, bars
 - [YCAMInterlab/Duration](https://github.com/YCAMInterlab/Duration) - Duration is an application for designing change over time
-- [mopidy/mopidy-tunein](https://github.com/mopidy/mopidy-tunein) - Mopidy extension for playing music from TuneIn
+- [mopidy/mopidy-tunein](https://github.com/mopidy/mopidy-tunein) - Mopidy extension for playing radio stations and podcasts from TuneIn
+- [mopidy/mopidy-scrobbler](https://github.com/mopidy/mopidy-scrobbler) - Mopidy extension for scrobbling played tracks to Last.fm or Libre.fm
+- [mopidy/mopidy-soundcloud](https://github.com/mopidy/mopidy-soundcloud) - Mopidy extension for playing music from SoundCloud
 - [diafygi/acme-nosudo](https://github.com/diafygi/acme-nosudo) - Free HTTPS certificates without having to trust the letsencrypt cli with sudo/root
 - [miek/sdr-stuff](https://github.com/miek/sdr-stuff) - 
 - [KarimJedda/whatsappcli](https://github.com/KarimJedda/whatsappcli) - Control your server from Whatsapp
@@ -2299,7 +2303,6 @@
 - [python/pythondotorg](https://github.com/python/pythondotorg) - Source code for python.org
 - [miguelgrinberg/microdot](https://github.com/miguelgrinberg/microdot) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/microdot
 - [django-commons/django-auditlog](https://github.com/django-commons/django-auditlog) - A Django app that keeps a log of changes made to an object.
-- [dabeaz-course/python-mastery](https://github.com/dabeaz-course/python-mastery) - Advanced Python Mastery (course by @dabeaz)
 - [BigglesZX/django-dragndrop-related](https://github.com/BigglesZX/django-dragndrop-related) - Drag-and-drop multiple upload of related images/files for Django admin
 - [inventree/InvenTree](https://github.com/inventree/InvenTree) - Open Source Inventory Management System
 - [astral-sh/ruff](https://github.com/astral-sh/ruff) - An extremely fast Python linter and code formatter, written in Rust.
@@ -2418,8 +2421,6 @@
 - [buckket/twtxt](https://github.com/buckket/twtxt) - Decentralised, minimalist microblogging service for hackers.
 - [micropython/micropython](https://github.com/micropython/micropython) - MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
 - [borntyping/python-colorlog](https://github.com/borntyping/python-colorlog) - A colored formatter for the python logging module
-- [mopidy/mopidy-scrobbler](https://github.com/mopidy/mopidy-scrobbler) - Mopidy extension for scrobbling played tracks to Last.fm or Libre.fm
-- [mopidy/mopidy-soundcloud](https://github.com/mopidy/mopidy-soundcloud) - Mopidy extension for playing music from SoundCloud
 - [rawpython/remi](https://github.com/rawpython/remi) - Python REMote Interface library. Platform independent. In about 100 Kbytes, perfect for your diet.
 - [iiSeymour/chromote](https://github.com/iiSeymour/chromote) - Simple wrapper to drive Google Chrome from Python
 - [getnikola/nikola](https://github.com/getnikola/nikola) - A static website and blog generator
