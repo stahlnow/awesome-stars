@@ -101,12 +101,11 @@
 
 ## Bikeshed 
 
-- [whatwg/usb](https://github.com/whatwg/usb) - Connecting hardware to the web.
 - [WebAudio/web-audio-api](https://github.com/WebAudio/web-audio-api) - The Web Audio API v1.1, developed by the W3C Audio WG
 
 ## C 
 
-- [charlesvestal/fm1-base](https://github.com/charlesvestal/fm1-base) - An MPL-2.0 base and template for M-VAVE FM-1 firmware, on felucca-bsp: platform, host simulator, browser emulator, Bluetooth MIDI, WiFi, USB audio
+- [tidelands/fm1-base](https://github.com/tidelands/fm1-base) - An MPL-2.0 base and template for M-VAVE FM-1 firmware, on felucca-bsp: platform, host simulator, browser emulator, Bluetooth MIDI, WiFi, USB audio
 - [thenewwazoo/FLAT-20](https://github.com/thenewwazoo/FLAT-20) - Korg MS-20 circuit simulator running on the FM-1
 - [jasonpersinger/ghoulbox-fm1-dungeon-synth](https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth) - GHOULBOX: dungeon synth firmware for the M-VAVE FM-1 (a fork of Felucca): cathedral reverb, tape, hurdy-gurdy engine, 59 curated sounds, old-RPG screen
 - [hugelton/Felucca](https://github.com/hugelton/Felucca) - Custom firmware for M-VAVE FM-1 (v1 Legacy — Successor: Fune)
@@ -243,6 +242,7 @@
 
 ## C++ 
 
+- [noiseeng/open-univer](https://github.com/noiseeng/open-univer) - Open-source framework for custom Noise Engineering Univer firmware
 - [GothenburgBitFactory/timewarrior](https://github.com/GothenburgBitFactory/timewarrior) - Timewarrior - Commandline Time Tracking and Reporting
 - [artemsen/swayimg](https://github.com/artemsen/swayimg) - Image viewer for Wayland
 - [TheWaveWarden/odin2](https://github.com/TheWaveWarden/odin2) - Odin 2 Synthesizer Plugin
@@ -263,7 +263,7 @@
 - [rocket/rocket](https://github.com/rocket/rocket) - Rocket
 - [ocornut/imgui](https://github.com/ocornut/imgui) - Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies
 - [tote-bag-labs/valentine](https://github.com/tote-bag-labs/valentine) - An open source compressor meant to pump and breathe
-- [patriciogonzalezvivo/glslViewer](https://github.com/patriciogonzalezvivo/glslViewer) - Console-based GLSL Sandbox for 2D/3D shaders
+- [patriciogonzalezvivo/glslViewer](https://github.com/patriciogonzalezvivo/glslViewer) - GlslViewer is a flexible console-base OpenGL Sandbox to display 2D/3D GLSL shaders without the need of an UI. It's easy to make your own UI on top of it, integrate to any project through it's WASM mod
 - [gbevin/ReceiveMIDI](https://github.com/gbevin/ReceiveMIDI) - Multi-platform command-line tool to monitor and receive MIDI messages
 - [gbevin/SendMIDI](https://github.com/gbevin/SendMIDI) - Multi-platform command-line tool to send out MIDI messages
 - [JvanKatwijk/qt-dab](https://github.com/JvanKatwijk/qt-dab) - Qt-DAB, a general software DAB (DAB+) decoder with a (slight) focus on showing the signal
@@ -513,6 +513,7 @@
 - [wwmm/easyeffects](https://github.com/wwmm/easyeffects) - Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications
 - [milligram/milligram](https://github.com/milligram/milligram) - A minimalist CSS framework.
 - [kerzol/markdown-mathjax](https://github.com/kerzol/markdown-mathjax) - Live markdown editor based on MathJax and Marked
+- [whatwg/usb](https://github.com/whatwg/usb) - Connecting hardware to the web.
 - [espressif/ESP31_RTOS_SDK](https://github.com/espressif/ESP31_RTOS_SDK) - ESP31B SDK based on FreeRTOS. For ESP32 please see http://github.com/espressif/esp-idf
 - [borismus/spectrogram](https://github.com/borismus/spectrogram) - Web Audio Spectrogram
 - [mirdej/etchingbox](https://github.com/mirdej/etchingbox) - portable pcb etching in a box
@@ -863,6 +864,7 @@
 
 ## Python 
 
+- [Rikorose/DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Noise supression using deep filtering
 - [sgmk/LaserShow-Xmas2026](https://github.com/sgmk/LaserShow-Xmas2026) - SGMK X-Mas Umtrunk 2026 @ Ponyhof34 — Helios ILDA Laser Deck (Rich CLI + Web UI + 46 live vector scenes & GIF gallery)
 - [un33k/python-slugify](https://github.com/un33k/python-slugify) - Returns unicode slugs
 - [fabiocaccamo/django-admin-interface](https://github.com/fabiocaccamo/django-admin-interface) - :superhero: :zap: django's default admin interface with superpowers - customizable themes, popup windows replaced by modals and many other features.
@@ -919,7 +921,7 @@
 - [inventree/InvenTree](https://github.com/inventree/InvenTree) - Open Source Inventory Management System
 - [cleanlab/cleanvision](https://github.com/cleanlab/cleanvision) - Automatically find issues in image datasets and practice data-centric computer vision.
 - [HackSoftware/Django-Styleguide](https://github.com/HackSoftware/Django-Styleguide) - Django styleguide used in HackSoft projects
-- [mriale/PyDPainter](https://github.com/mriale/PyDPainter) - A usable pixel art paint program written in Python
+- [mriale/PyDPainter](https://github.com/mriale/PyDPainter) - A Deluxe Paint-inspired pixel art editor written in Python, now with layer support.
 - [blueman-project/blueman](https://github.com/blueman-project/blueman) - Blueman is a GTK+ Bluetooth Manager
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - The agent engineering platform.
 - [jamesturk/scrapeghost](https://github.com/jamesturk/scrapeghost) - 👻 Experimental library for scraping websites using OpenAI's GPT API.
@@ -1136,7 +1138,7 @@
 - [maguowei/starred](https://github.com/maguowei/starred) - Create and maintain your own Awesome-style list from GitHub stars!
 - [jart/fabulous](https://github.com/jart/fabulous) - Print images, colors, and stylish text to the terminal with Python
 - [a1studmuffin/SpaceshipGenerator](https://github.com/a1studmuffin/SpaceshipGenerator) - A Blender script to procedurally generate 3D spaceships
-- [cedricbonhomme/Stegano](https://github.com/cedricbonhomme/Stegano) - A pure Python steganography module.
+- [cedricbonhomme/Stegano](https://github.com/cedricbonhomme/Stegano) - A pure Python steganography module. Mirror of https://sr.ht/~cedric/stegano
 - [ProfOak/ascii_py](https://github.com/ProfOak/ascii_py) - Make some ascii arts
 - [donnemartin/gitsome](https://github.com/donnemartin/gitsome) - A supercharged Git/GitHub command line interface (CLI).  An official integration for GitHub and GitHub Enterprise: https://github.com/works-with/category/desktop-tools
 - [jsvine/waybackpack](https://github.com/jsvine/waybackpack) - Download the entire Wayback Machine archive for a given URL.
@@ -1356,7 +1358,7 @@
 - [vuejs/vitepress](https://github.com/vuejs/vitepress) - Vite & Vue powered static site generator.
 - [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) - Your One-Stop Publication Workbench
 - [hashicorp-forge/hermes](https://github.com/hashicorp-forge/hermes) - A document management system
-- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation
+- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP
 - [DerYeger/yeger](https://github.com/DerYeger/yeger) - Monorepo for @yeger/ NPM packages
 - [nodeca/pica](https://github.com/nodeca/pica) - Resize image in browser with high quality and high speed
 - [tusen-ai/naive-ui](https://github.com/tusen-ai/naive-ui) - A Vue 3 Component Library. Fairly Complete. Theme Customizable. Uses TypeScript. Fast.
